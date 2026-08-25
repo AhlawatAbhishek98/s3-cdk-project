@@ -1,0 +1,34 @@
+node --version
+npm --version
+
+
+npm install -g aws-cdk
+
+cdk --version
+
+aws configure --> us-east-1
+
+mkdir s3-cdk-project
+cd s3-cdk-project
+cdk init app --language javascript
+
+
+npm install
+
+Change s3-cdk-project-stack.js in lib folder
+
+
+
+cdk synth---generates the template from your code
+
+
+cdk bootstrap ---creates cdk toolkit stack infra
+
+
+cdk deploy -- deploys the resource according to your codes template
+
+cdk list -- list all the stacks
+output: stack1
+
+
+cdk destroy stack1
